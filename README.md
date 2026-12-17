@@ -47,7 +47,25 @@ Dataset source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 - Product Analysis
 - Delivery Analysis
 - Payment Analysis
+## Dashboard Preview
 
+### Business Overview
+![Business Overview](business_overview.png)
+
+### Sales Analysis
+![Sales Analysis](sales_analysis.png)
+
+### Customer Analysis
+![Customer Analysis](customer_analysis.png)
+
+### Product Analysis
+![Product Analysis](product_analysis.png)
+
+### Delivery Analysis
+![Delivery Analysis](delivery_analysis.png)
+
+### Payment Analysis
+![Payment Analysis](payment_analysis.png)
 ## Project Files
 - `app.py` – Streamlit dashboard application
 - `Cart2Insights_Analysis.ipynb` – Python analysis notebook (to be uploaded)
