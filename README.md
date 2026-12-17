@@ -49,26 +49,22 @@ Dataset source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 - Payment Analysis
 ## Dashboard Preview
 
-### Business Overview
-![Business Overview](business_overview.png)
+## Dashboard Preview
 
-### Sales Analysis
-![Sales Analysis](sales_analysis.png)
+### Dashboard Screenshot 1
+![Screenshot 1](Screenshot%202026-12-17%20194018.png)
 
-### Customer Analysis
-![Customer Analysis](customer_analysis.png)
+### Dashboard Screenshot 2
+![Screenshot 2](Screenshot%202026-12-17%20194127.png)
 
-### Product Analysis
-![Product Analysis](product_analysis.png)
+### Dashboard Screenshot 3
+![Screenshot 3](Screenshot%202026-12-17%20194139.png)
 
-### Delivery Analysis
-![Delivery Analysis](delivery_analysis.png)
+### Dashboard Screenshot 4
+![Screenshot 4](Screenshot%202026-12-17%20194151.png)
 
-### Payment Analysis
-![Payment Analysis](payment_analysis.png)
-## Project Files
-- `app.py` – Streamlit dashboard application
-- `Cart2Insights_Analysis.ipynb` – Python analysis notebook (to be uploaded)
+### Dashboard Screenshot 5
+![Screenshot 5](Screenshot%202026-12-17%20194204.png)
 
-## Project Outcome
-An interactive e-commerce analytics dashboard developed to explore historical business data and support data-driven decision-making.
+### Dashboard Screenshot 6
+![Screenshot 6](Screenshot%202026-12-17%20194215.png)alytics dashboard developed to explore historical business data and support data-driven decision-making.
